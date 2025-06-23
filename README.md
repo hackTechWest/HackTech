@@ -1,3 +1,16 @@
+GUIDE D'installation
+--etape0: Telecharge le ficher zip dans le depot ou clonne le simplement
+--etape1: etraire le ficher dans htdocs de votre xampp ou wampp ou bien rediriger votre dosier local dans htdocs si vous laver clonner
+--etape1: lancé XAMPP ou WAMPP
+--etape2: Creer une base de donner appeler: 'sanja'
+--etape3: importer la base de donner ByteBazaar.sql sa se trouve dans  'C:\xampp\htdocs\HackTech\ByteBazaar-Ecommerce-Store-PHP-MySQL-main\ByteBazaar.sql' dans la base de donner de sanja
+
+
+
+
+
+
+
 # ByteBazaar-Ecommerce-Store-PHP-MySQL
 An E-Commerce Store selling Computer parts and accessories built with proper implementation of MySQL as a database and PHP as the back-end language as well as Javascript.
 
