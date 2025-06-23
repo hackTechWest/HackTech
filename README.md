@@ -66,7 +66,7 @@ cd php-mysql-marketplace
 ### 3️⃣ **Set Up the Database**  
 - **Create a new MySQL database**:  
   ```sql
-  CREATE DATABASE marketplace;
+  CREATE DATABASE sanja;
   ```
 - **Import the database schema**:  
   ```bash
