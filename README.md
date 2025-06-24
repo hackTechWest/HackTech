@@ -1,7 +1,7 @@
 
 # 🛒 PHP MySQL Marketplace 
 
-Ceci est une **plateforme de marché en ligne** développée en **PHP et MySQL**, où les utilisateurs peuvent **acheter et vendre des produits** facilement. Le projet démontre l'utilisation de **PHP pour le script côté serveur** et de **MySQL pour la gestion de base de données**.  
+Ceci est une **plateforme de marché en ligne** **(SANJA~APP)** développée en **PHP et MySQL**, où les utilisateurs peuvent **acheter et vendre des produits** facilement. Le projet démontre l'utilisation de **PHP pour le script côté serveur** et de **MySQL pour la gestion de base de données**.  
 
 ![🛍 Bannière du Marketplace](php-mysql-marketplace-main\src\images\banner.png?raw=true)
 
