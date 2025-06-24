@@ -1,5 +1,5 @@
 
-# 🛒 PHP MySQL Marketplace  
+# 🛒 PHP MySQL Marketplace  Magistral
 
 Ceci est une **plateforme de marché en ligne** développée en **PHP et MySQL**, où les utilisateurs peuvent **acheter et vendre des produits** facilement. Le projet démontre l'utilisation de **PHP pour le script côté serveur** et de **MySQL pour la gestion de base de données**.  
 
