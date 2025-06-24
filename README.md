@@ -1,81 +1,82 @@
+
 # 🛒 PHP MySQL Marketplace  
 
-This is an **online marketplace platform** built using **PHP and MySQL**, where users can **buy and sell products** with ease. The project demonstrates the use of **PHP for server-side scripting** and **MySQL for database management**.  
+Ceci est une **plateforme de marché en ligne** développée en **PHP et MySQL**, où les utilisateurs peuvent **acheter et vendre des produits** facilement. Le projet démontre l'utilisation de **PHP pour le script côté serveur** et de **MySQL pour la gestion de base de données**.  
 
-![🛍 Marketplace Banner](php-mysql-marketplace-main\src\images\banner.png?raw=true)
-
----
-
-## 🎯 **Features**  
-
-✅ **🔐 User Registration & Login** – Users can create accounts, log in, and manage their profiles  
-✅ **🛍 Product Listings** – Sellers can list products with price, description, and images  
-✅ **🔎 Search & Filters** – Users can search for products and filter them based on various criteria  
-✅ **🛒 Shopping Cart** – Users can add products to their cart and proceed to checkout  
-✅ **📦 Order Management** – Admins can manage orders and update order statuses  
+![🛍 Bannière du Marketplace](php-mysql-marketplace-main\src\images\banner.png?raw=true)
 
 ---
 
-## 🔑 **Login Page** 
-![🔑 Login Roles](./src/images/roles.png?raw=true)
+## 🎯 **Fonctionnalités**  
 
-- **🖥 Admin Login:** `iqbolshoh`  
-- **👤 Seller Login:** `user`  
-- **👤 User Login:** `user`  
-- **🔑 Password:** `IQBOLSHOH`  
-
----
-
-## 👥 **User Roles**  
-### 🏆 **Admin**  
-![⚙ Admin Panel](./src/images/admin.png?raw=true)
-- 🔹 Manages the entire marketplace  
-- 🔹 Can view and manage all users and their products  
-- 🔹 Can update or delete any listings  
-- 🔹 Oversees order management and resolves issues  
-- 🔹 Can **block** users if needed  
-
-### 🛒 **Seller**  
-![🛍 Seller Panel](./src/images/seller.png?raw=true)
-- 🔹 Can **list** products for sale and manage their listings  
-- 🔹 Can view and update their **orders**  
-- 🔹 Manages their **profile and product details**  
-
-### 👤 **User (Customer)**  
-![🛍 User Panel](./src/images/user.png?raw=true)
-- 🔹 Can **browse products**, add them to the cart, and **purchase**  
-- 🔹 Can create and manage their **profile**  
-- 🔹 Can view **order history** and track orders  
+✅ **🔐 Inscription & Connexion des utilisateurs** – Les utilisateurs peuvent créer des comptes, se connecter et gérer leurs profils  
+✅ **🛍 Annonces de Produits** – Les vendeurs peuvent publier des produits avec prix, description et images  
+✅ **🔎 Recherche & Filtres** – Les utilisateurs peuvent rechercher des produits et les filtrer selon divers critères  
+✅ **🛒 Panier d’Achat** – Les utilisateurs peuvent ajouter des produits à leur panier et passer à la caisse  
+✅ **📦 Gestion des Commandes** – Les administrateurs peuvent gérer les commandes et mettre à jour leur statut  
 
 ---
 
-## ⚡ **Installation Guide**  
+## 🔑 **Page de Connexion** 
+![🔑 Rôles de Connexion](./src/images/roles.png?raw=true)
 
-To set up the **PHP-MySQL Marketplace**, follow these steps:  
+- **🖥 Connexion Admin :** `iqbolshoh`  
+- **👤 Connexion Vendeur :** `user`  
+- **👤 Connexion Utilisateur :** `user`  
+- **🔑 Mot de Passe :** `IQBOLSHOH`  
 
-### 1️⃣ **Clone the Repository**  
+---
+
+## 👥 **Rôles des Utilisateurs**  
+### 🏆 **Administrateur**  
+![⚙ Panneau Admin](./src/images/admin.png?raw=true)
+- 🔹 Gère l'ensemble de la plateforme  
+- 🔹 Peut voir et gérer tous les utilisateurs et leurs produits  
+- 🔹 Peut modifier ou supprimer toute annonce  
+- 🔹 Supervise la gestion des commandes et résout les problèmes  
+- 🔹 Peut **bloquer** des utilisateurs si nécessaire  
+
+### 🛒 **Vendeur**  
+![🛍 Panneau Vendeur](./src/images/seller.png?raw=true)
+- 🔹 Peut **ajouter** des produits à vendre et gérer ses annonces  
+- 🔹 Peut voir et mettre à jour ses **commandes**  
+- 🔹 Gère son **profil et les détails des produits**  
+
+### 👤 **Utilisateur (Client)**  
+![🛍 Panneau Utilisateur](./src/images/user.png?raw=true)
+- 🔹 Peut **parcourir les produits**, les ajouter au panier et **acheter**  
+- 🔹 Peut créer et gérer son **profil**  
+- 🔹 Peut voir l’**historique des commandes** et suivre les commandes  
+
+---
+
+## ⚡ **Guide d’Installation**  
+
+Pour configurer le **PHP-MySQL Marketplace**, suivez ces étapes :  
+
+### 1️⃣ **Cloner le Dépôt**  
 ```bash
 git clone https://github.com/Iqbolshoh/php-mysql-marketplace.git
 ```
 
-### 2️⃣ **Navigate to the Project Directory**  
+### 2️⃣ **Accéder au Répertoire du Projet**  
 ```bash
 cd php-mysql-marketplace
 ```
 
-### 3️⃣ **Set Up the Database**  
-- **Create a new MySQL database**:  
+### 3️⃣ **Créer la Base de Données**  
+- **Créer une nouvelle base de données MySQL** :  
   ```sql
   CREATE DATABASE sanja;
   ```
-- **Import the database schema**:  
+- **Importer le schéma de la base de données** :  
   ```bash
   mysql -u yourusername -p marketplace < db/database.sql
   ```
 
-### 4️⃣ **Configure Database Connection**  
-- Open the **`config.php`** file in the root directory  
-- Update the database credentials:  
+### 4️⃣ **Configurer la Connexion à la Base de Données**  
+- Ouvrir le fichier **`config.php`** à la racine du projet  
+- Mettre à jour les informations de connexion à la base de données :  
   ```php
   <?php
 
@@ -92,19 +93,18 @@ cd php-mysql-marketplace
       }
   }
   ```
-- **Ensure you have a `Database` class** in the `config.php` file  
+- **Assurez-vous d’avoir une classe `Database`** dans le fichier `config.php`  
 
-### 5️⃣ **Run the Application**  
-- Deploy on a **PHP-compatible server** (Apache, Nginx, or XAMPP)  
-- Open your browser and access:  
+### 5️⃣ **Lancer l’Application**  
+- Déployer sur un **serveur compatible PHP** (Apache, Nginx ou XAMPP)  
+- Ouvrir le navigateur et accéder à :  
   ```
   http://localhost/php-mysql-marketplace
   ```
 
 ---
 
-
-## 🖥 Technologies Used
+## 🖥 Technologies Utilisées
 ![HTML](https://img.shields.io/badge/HTML-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
@@ -113,8 +113,8 @@ cd php-mysql-marketplace
 ![PHP](https://img.shields.io/badge/PHP-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 
-## 📜 License
-This project is open-source and available under the **MIT License**.
+## 📜 Licence
+Ce projet est open-source et disponible sous la **licence MIT**.
 
-## 🤝 Contributing  
-🎯 Contributions are welcome! If you have suggestions or want to enhance the project, feel free to fork the repository and submit a pull request.
+## 🤝 Contribution  
+🎯 Les contributions sont les bienvenues ! Si vous avez des suggestions ou souhaitez améliorer le projet, n’hésitez pas à forker le dépôt et à soumettre une pull request.
