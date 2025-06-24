@@ -21,9 +21,9 @@ Ceci est une **plateforme de marché en ligne** développée en **PHP et MySQL**
 ![🔑 Rôles de Connexion](./src/images/roles.png?raw=true)
 
 - **🖥 Connexion Admin :** `iqbolshoh`  
-- **👤 Connexion Vendeur :** `user`  
+- **👤 Connexion Vendeur :** `seller`  
 - **👤 Connexion Utilisateur :** `user`  
-- **🔑 Mot de Passe :** `IQBOLSHOH`  
+- **🔑 Mot de Passe pour tout les utilisateur pars defaut:** `IQBOLSHOH`  
 
 ---
 
