@@ -7,9 +7,9 @@
                         <a href="./"><img src="./src/images/logo.png" alt=""></a>
                     </div>
                     <ul>
-                        <li>Address: Samarkand</li>
-                        <li>Phone: +998 (99) 779 99 33</li>
-                        <li>Email: iilhomjonov777@gmail.com</li>
+                        <li>Address: Bafoussam.Cameroon</li>
+                        <li>Phone: (+237) 683 642 316</li>
+                        <li>Email: sanja@gmail.com</li>
                     </ul>
                 </div>
             </div>
@@ -31,7 +31,7 @@
             <div class="col-lg-4 col-md-12">
                 <div class="footer__widget">
                     <h6>Join Our Newsletter Now</h6>
-                    <p>Get E-mail updates about our latest shop and special offers.</p>
+                    <p>Get E-mail updates about our latest products/model and special offers.</p>
                     <form action="#">
                         <input type="text" placeholder="Enter your mail">
                         <button type="submit" class="site-btn">Subscribe</button>
@@ -40,8 +40,8 @@
                         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
                     <div class="footer__widget__social">
                         <a href="#"><i class="fab fa-facebook"></i></a>
-                        <a href="https://www.instagram.com/iqbolshoh_777/"><i class="fab fa-instagram"></i></a>
-                        <a href="https://www.x.com/iqbolshoh_777/"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
                         <a href="#"><i class="fab fa-pinterest"></i></a>
                     </div>
                 </div>

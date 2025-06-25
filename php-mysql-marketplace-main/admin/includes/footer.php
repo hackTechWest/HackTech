@@ -1,6 +1,6 @@
 <footer class="main-footer">
     <div class="float-right d-none d-sm-inline">
-        Anything you want
+        "A Woman's wrap is more than clothing-it's her pride, her art, her history."
     </div>
-    <strong>Copyright &copy; 2024 <a href="https://Iqbolshoh.uz">Iqbolshoh.uz</a>.</strong> All rights reserved.
+    <strong>Copyright &copy; 2025 <a href="https://sanja.com">sanja.com</a>.</strong> All rights reserved.
 </footer>

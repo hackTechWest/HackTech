@@ -64,8 +64,8 @@ function countTable($table)
     </div>
     <div class="humberger__menu__contact">
         <ul>
-            <li><i class="fa fa-envelope"></i> iilhomjonov777@gmail.com </li>
-            <li>Free Shipping for all Orders over $99</li>
+            <li><i class="fa fa-envelope"></i> sanja@gmail.com </li>
+            <li>Free Shipping for all Orders over 50000FCFA</li>
         </ul>
     </div>
 </div>
@@ -77,8 +77,8 @@ function countTable($table)
                 <div class="col-lg-6">
                     <div class="header__top__left">
                         <ul>
-                            <li><i class="fa fa-envelope"></i> iilhomjonov777@gmail.com </li>
-                            <li>Free Shipping for all Orders over $99</li>
+                            <li><i class="fa fa-envelope"></i> sanja@gmail.com </li>
+                            <li>Free Shipping for all Orders over 50000FCFA</li>
                         </ul>
                     </div>
                 </div>
@@ -137,7 +137,7 @@ function countTable($table)
                         <li><a href="./shoping-cart.php"><i class="fa fa-shopping-bag"></i>
                                 <span><?= countTable('cart'); ?></span></a></li>
                     </ul>
-                    <div class="header__cart__price">Total: <span>$<?= number_format($total_price, 2); ?></span>
+                    <div class="header__cart__price">Total: <span>FCFA<?= number_format($total_price, 2); ?></span>
                     </div>
                 </div>
             </div>
@@ -198,7 +198,7 @@ function countTable($table)
                             <i class="fa fa-phone"></i>
                         </div>
                         <div class="hero__search__phone__text">
-                            <h5>+998 (99) 779 99 33</h5>
+                            <h5>(+237) 683 642 316</h5>
                             <span>support 24/7</span>
                         </div>
                     </div>

@@ -13,7 +13,7 @@ $seller_id = $_SESSION['id'];
     <meta http-equiv="x-ua-compatible" content="ie=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="icon" href="../favicon.ico">
-    <title>AdminLTE 3 | My Products</title>
+    <title>Sanja | Suplier</title>
     <?php include 'includes/css.php'; ?>
     <link rel="stylesheet" href="../src/css/card.css" type="text/css">
 </head>
@@ -125,8 +125,8 @@ $seller_id = $_SESSION['id'];
                                 <div class="product__discount__item__text">
                                     <span><?php echo $category_name ?></span>
                                     <h5><a href="#"><?php echo $product['name'] ?></a></h5>
-                                    <div class="product__item__price">$<?php echo $product['price_current'] ?>
-                                        <span>$<?php echo $product['price_old'] ?></span>
+                                    <div class="product__item__price"><?php echo $product['price_current'] ?>FCFA
+                                        <span><?php echo $product['price_old'] ?>FCFA</span>
                                     </div>
                                 </div>
                             </div>
