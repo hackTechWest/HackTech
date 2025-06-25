@@ -76,7 +76,7 @@ class Database
 
     // public function hashPassword($password)
     // {
-    //     return hash_hmac('sha256', $password, 'iqbolshoh');
+    // return hash_hmac('sha256', $password, 'iqbolshoh');
     // }
 
     // public function authenticate($username, $password, $table)
