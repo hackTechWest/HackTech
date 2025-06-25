@@ -20,18 +20,10 @@ Ceci est une **plateforme de marché en ligne** **(SANJA~APP)** développée en 
 ## 🔑 **Page de Connexion** 
 ![🔑 Rôles de Connexion](./src/images/roles.png?raw=true)
 
-- **🖥 Connexion Admin :** `john`  
-- **🔑 Mot de Passe Administrateur:** `magistral20035`  
-
-- **👤 Connexion Utilisateur :** `kilane`  
-- **🔑 Mot de Passe Utilisateur kilane:** `kilane20035`  
-
-- **👤 Connexion Utilisateur :** `karl`  
-- **🔑 Mot de Passe Utilisateur kilane:** `karl20035`  
-
-- **👤 Connexion Vendeur :** `adamou`  
-- **🔑 Mot de Passe Vendeur adamou:** `adamou20035`  
-
+- **🖥 Connexion Admin :** `iqbolshoh`  
+- **👤 Connexion Vendeur :** `user`  
+- **👤 Connexion Utilisateur :** `user`  
+- **🔑 Mot de Passe :** `IQBOLSHOH` 
 
 ---
 
