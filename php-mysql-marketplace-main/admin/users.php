@@ -46,7 +46,7 @@
                                     <h3>
                                         <?php print_r($query->executeQuery('SELECT * FROM accounts WHERE role = "seller"')->num_rows) ?>
                                     </h3>
-                                    <p>Sellers</p>
+                                    <p>Supliers</p>
                                 </div>
                                 <div class="icon">
                                     <i class="ion ion-bag"></i>

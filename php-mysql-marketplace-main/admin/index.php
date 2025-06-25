@@ -41,13 +41,15 @@
                                     <h3>
                                         <?php print_r($query->executeQuery('SELECT * FROM accounts WHERE role = "seller"')->num_rows) ?>
                                     </h3>
-                                    <p>Sellers</p>
+                                    <p>Supliers</p>
                                 </div>
                                 <div class="icon">
                                     <i class="ion ion-bag"></i>
 
                                 </div>
-                                <a href="./sellers.php" class="small-box-footer">More info <i
+                                <a href="./sellers.php" class="small-box-footer nav-link <?php 
+                                // echo ($Page === 'sellers') ? 'active' : '';
+                                 ?>">More info <i
                                         class="fas fa-arrow-circle-right"></i></a>
                             </div>
                         </div>
@@ -63,7 +65,9 @@
 
                                     <i class="ion ion-stats-bars"></i>
                                 </div>
-                                <a href="./users.php" class="small-box-footer">More info <i
+                                <a href="./users.php" class="small-box-footer nav-link <?php 
+                                // echo ($Page === 'users') ? 'active' : ''; 
+                                ?>">More info <i
                                         class="fas fa-arrow-circle-right"></i></a>
                             </div>
                         </div>
