@@ -23,7 +23,7 @@ Ceci est une **plateforme de marché en ligne** **(SANJA~APP)** développée en 
 - **🖥 Connexion Admin :** `iqbolshoh`  
 - **👤 Connexion Vendeur :** `seller`  
 - **👤 Connexion Utilisateur :** `user`  
-- **🔑 Mot de Passe pour tout les utilisateur pars defaut:** `magistral20035`  
+- **🔑 Mot de Passe pour tout les utilisateur pars defaut:** `IQBOLSHOH`  
 
 ---
 
