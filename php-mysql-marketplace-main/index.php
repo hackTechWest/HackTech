@@ -11,7 +11,7 @@
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <link rel="icon" href="./favicon.ico">
     <title>iMarket | Home</title>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200;300;400;600;900&display=swap" rel="stylesheet">
+    <link href="../includes/css2.css" rel="stylesheet">
     <link rel="stylesheet" href="./src/css/bootstrap.min.css" type="text/css">
     <link rel="stylesheet" href="./src/css/font-awesome.min.css" type="text/css">
     <link rel="stylesheet" href="./src/css/elegant-icons.css" type="text/css">
@@ -20,7 +20,7 @@
     <link rel="stylesheet" href="./src/css/owl.carousel.min.css" type="text/css">
     <link rel="stylesheet" href="./src/css/slicknav.min.css" type="text/css">
     <link rel="stylesheet" href="./src/css/style.css" type="text/css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+    <link rel="stylesheet" href="../includes/sweetalert2.min.css">
 </head>
 
 <body>
@@ -33,7 +33,7 @@
                 <div class="col-lg-3 col-md-5">
                     <div class="sidebar">
                         <div class="sidebar__item">
-                            <h4>Categoriya</h4>
+                            <h4>Categories</h4>
                             <ul>
                                 <?php
                                 $categories = $query->select('categories', '*');
@@ -117,8 +117,8 @@
                                                     <h5><a
                                                             onclick="openProductDetails(<?php echo $product_id; ?>)"><?php echo $product_name; ?></a>
                                                     </h5>
-                                                    <div class="product__item__price">$<?php echo $price_current; ?>
-                                                        <span>$<?php echo $price_old; ?></span>
+                                                    <div class="product__item__price"><?php echo $price_current; ?>FCFA
+                                                        <span><?php echo $price_old; ?>FCFA</span>
                                                     </div>
                                                 </div>
                                             </div>
@@ -183,8 +183,8 @@
                                         <h5><a
                                                 onclick="openProductDetails(<?php echo $product_id; ?>)"><?php echo $product_name; ?></a>
                                         </h5>
-                                        <div class="product__item__price">$<?php echo $price_current; ?>
-                                            <span>$<?php echo $price_old; ?></span>
+                                        <div class="product__item__price"><?php echo $price_current; ?>FCFA
+                                            <span><?php echo $price_old; ?>FCFA</span>
                                         </div>
                                     </div>
                                 </div>

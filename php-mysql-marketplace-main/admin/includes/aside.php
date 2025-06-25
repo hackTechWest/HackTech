@@ -33,7 +33,7 @@
                             <li class="nav-item">
                                 <a href="./" class="nav-link <?php echo ($Menu === 'sellers') ? 'active' : ''; ?>">
                                     <i class="far fa-circle nav-icon"></i>
-                                    <p>Seller</p>
+                                    <p>Supliers</p>
                                 </a>
                             </li>
                         </ul>
